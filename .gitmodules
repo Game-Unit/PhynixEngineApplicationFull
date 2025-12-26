@@ -1,0 +1,3 @@
+[submodule "PhynixEngine"]
+	path = PhynixEngine
+	url = https://github.com/Game-Unit/PhynixEngine.git
